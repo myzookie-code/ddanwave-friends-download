@@ -8,8 +8,7 @@
 
 | 파일 | 설명 |
 |---|---|
-| **[딴파형 프렌즈 설치 파일 받기](https://github.com/myzookie-code/ddanwave-friends-download/releases/latest/download/DDANWAVE-Friends-Setup.exe)** | 이것 하나만 받으면 됩니다 (약 28 MB) |
-| [이름폭스 장면 인식 팩](https://github.com/myzookie-code/ddanwave-friends-download/releases/download/scenepack-v1.0.0/NameFox-ScenePack-v1.0.0.dwpack) | 선택. 사진 내용을 보고 이름을 지어 주는 기능이 필요할 때만 (약 160 MB) |
+| **[딴파형 프렌즈 설치 파일 받기](https://github.com/myzookie-code/ddanwave-friends-download/releases/latest/download/DDANWAVE-Friends-Setup.exe)** | 이것 하나만 받으면 됩니다 (약 200 MB, 사진 내용을 알아보는 이름폭스 장면 인식 팩 포함) |
 | [바뀐 점·지난 버전 보기](https://github.com/myzookie-code/ddanwave-friends-download/releases) | 버전별 설명과 확인용 SHA256 값 |
 
 위 「설치 파일 받기」 링크는 늘 **가장 새로운 버전**을 가리킵니다. 다른 사람에게 알려 줄 때도 이 페이지 주소를 그대로 보내 주세요.
